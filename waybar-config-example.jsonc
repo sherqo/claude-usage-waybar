@@ -1,0 +1,13 @@
+{
+  "modules-left": [
+    "custom/claude-usage"
+  ],
+
+  "custom/claude-usage": {
+    "format": "{}",
+    "exec": "~/bin/ccu",
+    "return-type": "json",
+    "interval": 60,
+    "on-click": "xdg-open https://claude.ai/settings/usage"
+  }
+}
