@@ -32,7 +32,7 @@ USAGE_PAGE = "https://claude.ai/settings/usage"
 OAUTH_BETA = "oauth-2025-04-20"
 USER_AGENT = "claude-usage-waybar/" + VERSION
 
-DEFAULT_FORMAT = "CC {fiveHour_pct}%"
+DEFAULT_FORMAT = "{fiveHour_pct}%"
 DEFAULT_CACHE_TTL = 60
 DEFAULT_TIMEOUT = 10
 

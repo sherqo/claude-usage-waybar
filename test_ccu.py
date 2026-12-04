@@ -28,7 +28,7 @@ class MeterFormattingTests(unittest.TestCase):
 
     def test_bar_shows_five_hour(self):
         meters = ccu.parse_meters(self.data)
-        self.assertEqual(ccu.render_text(meters, ccu.DEFAULT_FORMAT), "CC 50%")
+        self.assertEqual(ccu.render_text(meters, ccu.DEFAULT_FORMAT), "50%")
         self.assertEqual(ccu.render_text(meters, "{week_pct}% {opus_pct}"), "20% -")
         self.assertEqual(ccu._class_for(meters), "medium")
 

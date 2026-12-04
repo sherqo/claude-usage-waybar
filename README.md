@@ -5,7 +5,7 @@ your 5-hour session percentage; hover to see the 5-hour and weekly limits,
 reset times, any model-specific weekly limits, and what used your week.
 
 ```
-CC 6%
+6%
 ```
 
 Hover:
@@ -74,7 +74,7 @@ Template fields: `fiveHour_*`, `week_*`, `opus_*`, `sonnet_*` with suffixes
 Optional config at `~/.config/claude-usage/config.json`:
 
 ```json
-{ "format": "CC {fiveHour_pct}%", "cache_ttl": 60, "timeout": 10 }
+{ "format": "{fiveHour_pct}%", "cache_ttl": 60, "timeout": 10 }
 ```
 
 Waybar classes: `low`, `medium` (50%+), `high` (80%+), `critical` (100% or
